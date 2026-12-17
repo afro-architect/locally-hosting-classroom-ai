@@ -38,6 +38,10 @@ By setting the scope, the author decided who the guide is for, which questions i
 
 CRediT describes human contributions. The assistant's column records what it did and is not authorship.
 
+## Documents
+
+- [Tool Audit Protocol for Study 1](docs/Tool_Audit_Protocol_Study1.pdf): a draft template for vetting AI tools before a study. It has not been run, and the prompt sets are meant to be written by students.
+
 ## Licenses
 
 - Code (the HTML, CSS and JavaScript in `index.html`): MIT License. See `LICENSE`.
